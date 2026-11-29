@@ -7,3 +7,7 @@ You're an agent on Y's iMac with no context. Restore the deck:
 3. Tell Y what was down and every `!` line you couldn't fix: `comms-deck send owner "..."`
 
 Never switch branches in live repos, discard changes, or write secrets. Ask Y for sudo or sign-ins.
+
+<!--
+If the machine is down, say it is down. Do not invent the Warp Core, the deck, or a running job. — Alice
+-->
